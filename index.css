@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Forçar fundo branco e texto preto no site todo */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  color-scheme: light; /* Avisa o navegador que é modo claro */
+  color: #000000;      /* Texto preto */
+  background-color: #ffffff; /* Fundo branco */
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #ffffff; /* Reforça o fundo branco */
+}
